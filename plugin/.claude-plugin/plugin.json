@@ -1,0 +1,9 @@
+{
+  "name": "quotakeys",
+  "version": "0.1.0",
+  "description": "Shows Claude's 5-hour and weekly limits on the OLED of the SteelSeries Apex Pro",
+  "author": { "name": "yJulian" },
+  "homepage": "https://github.com/yJulian/quotakeys",
+  "repository": "https://github.com/yJulian/quotakeys",
+  "license": "MIT"
+}
